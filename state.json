@@ -30,7 +30,8 @@
     "2026-07",
     "2026-10",
     "2026-12",
-    "2027-01"
+    "2027-01",
+    "2027-04"
   ],
   "shopify:seen_payments": [
     "https://shopify.dev/changelog/payment-mandates-id-field",
@@ -137,6 +138,7 @@
     "https://shopify.dev/changelog/new-trusted-vault-origin-signal-in-payments-apps-api",
     "https://shopify.dev/changelog/retry_declined-added-to-customerpaymentmethodrevocationreason",
     "https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers",
-    "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api"
+    "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api",
+    "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method"
   ]
 }
