@@ -139,6 +139,7 @@
     "https://shopify.dev/changelog/retry_declined-added-to-customerpaymentmethodrevocationreason",
     "https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers",
     "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api",
-    "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method"
+    "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",
+    "https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts"
   ]
 }
